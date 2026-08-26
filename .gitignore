@@ -1,0 +1,10 @@
+.venv/
+.venv-1/
+__pycache__/
+.idea/
+*.pyc
+dataset_1/
+
+dataset_1/
+
+oracleJdk-26/
